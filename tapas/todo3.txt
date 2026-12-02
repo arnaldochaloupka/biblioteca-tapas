@@ -220231,7 +220231,7 @@ http://www.bnm.me.gov.ar/giga1/documentos/EL008359.pdf
 =650  04$aPADECIMIENTO JUVENIL
 =650  04$aPADECIMIENTO INFANTIL
 =659  \\$aEDUCACION
-=952  \\$p010905$abp3$bbp3$o37.015$lNEGRO * AMARILLO 92 /$yBK
+=952  \\$pBAJA 010905$abp3$bbp3$o37.015$lNEGRO * AMARILLO 92 /$yBK
 =942  \\$cBK
 
 =LDR ######nam a22#####4a 4500
